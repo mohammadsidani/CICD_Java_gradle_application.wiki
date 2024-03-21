@@ -2,9 +2,9 @@
 - Jenkins server and github repository 
 
 
-## setup 
+## Setup 
 
-we need to install plugin which are mentioned in below table 
+We need to install plugin which are mentioned in below table 
 
 Plugin	| Version
 ---------|---------
