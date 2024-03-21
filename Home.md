@@ -10,4 +10,4 @@
 
 [How to pull the images from private repository ( nexus ) to k8s kubeadm cluster](https://github.com/mohammadsidani/CICD_Java_gradle_application/wiki/How-to-pull-the-images-from-private-repository-(-nexus-)-to-k8s-kubeadm-cluster)
 
-[connecting jenkins with kubernetes cluster](https://github.com/mohammadsidani/CICD_Java_gradle_application/wiki/connecting-jenkins-with-kubernetes-cluster)
+[Connecting jenkins with kubernetes cluster](https://github.com/mohammadsidani/CICD_Java_gradle_application/wiki/connecting-jenkins-with-kubernetes-cluster)
